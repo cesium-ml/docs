@@ -9,6 +9,10 @@ Examples of how to use the :code:`cesium` library to perform machine learning
 for time series data.
 
 
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
 
 .. raw:: html
 
@@ -25,7 +29,7 @@ for time series data.
   .. image:: /auto_examples/images/thumb/sphx_glr_plot_EEG_Example_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_plot_EEG_Example.py`
+  :doc:`/auto_examples/plot_EEG_Example`
 
 .. raw:: html
 
